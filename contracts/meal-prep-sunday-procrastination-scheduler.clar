@@ -466,7 +466,7 @@
         optimal-day: (find-optimal-day current-patterns (get actual-day session)),
         optimal-time: (find-optimal-time current-patterns (get actual-time session)),
         meal-prep-success-rate: (get meal-prep-success-rate current-patterns), ;; Updated separately
-        reality-gap-factor: (calculate-reality-gap-factor session)
+        reality-gap-factor: u50
       }
     )
   )
